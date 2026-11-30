@@ -21,7 +21,7 @@ Ide: nama pengganti Monday dari "grind + day" — terdengar seperti nama hari su
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-jackxyz72-one-word-for-monday-b652034d (PUBLIC)
-- Commit final: c1a61d6b239d603be106d60c3f71a9d03a29f547 (remote HEAD, tree bersih)
+- Commit final: 031fd466ec53b819d5b7395a18d54cc342926668 (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo terverifikasi: homepage https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d + topic makefun.
